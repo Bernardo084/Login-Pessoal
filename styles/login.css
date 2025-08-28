@@ -1,0 +1,206 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    justify-content: end;
+    position: absolute;
+    width: 100vw;
+    height: 40px;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+}
+nav > a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    width: 40px;
+    height: 40px;
+    background-color: #FF0090;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px #ff00904d;
+    transition: background-color 0.5s, box-shadow 0.5s, transform 0.3s;
+}
+nav > a:hover{
+    background-color: #ffddf0;
+    box-shadow: 0px 0px 20px #ffddf04d;
+    transform: scale(1.1);
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-image: linear-gradient(to bottom, #070509, #150f1b, #070509);
+}
+#right-login{   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+    width: 50%;
+}
+#login-area{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 480px;
+    width: 500px;
+    padding: 20px;
+    background-color: #201729;
+    border-radius: 20px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.671);
+    border: 1px solid;
+    border-image:  linear-gradient(to bottom, #FF4DB2, #FF0090, #CC0074, #802659,) 1;
+    animation-name: border_login_area;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+}
+@keyframes border_login_area{
+    0%{
+
+    }
+    100%{
+
+    }
+}
+#login-area > h1{
+    color: #FF0090;
+    font-size: 45px;
+    margin-bottom: 15px;
+    text-shadow: 0px 0px 20px #ff00904d;
+}
+.form{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 70%;
+    margin: 5px;
+}
+.form > label{
+    color: #ffddf0;
+}
+.form > input{
+    height: 42px;
+    padding: 5px;
+    background-color: rgb(49, 39, 59);
+    border-radius: 10px;
+    font-size: 14px;
+    color: #ffecf7;
+    border: none;
+    outline: none;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.384);
+}
+.form > ::placeholder{
+    color: #ffecf7;
+}
+#extra-info{
+    font-size: 14px;
+}
+#extra-info > label{
+    color: #ffddf0;
+    margin-right: 60px;
+}
+#extra-info > input{
+    display: none;
+}
+
+#extra-info input + label::before{
+    content: '';
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+    background-color: #ffecf7;
+    border: 1px solid #6e003d;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 2px;
+    margin-bottom: 3px;
+    transition: background-color 0.5s;
+}
+#extra-info input:checked + label:before{
+    background-image: url(../image/checkmark.svg);
+    background-repeat: no-repeat;
+    background-color: #FF0090;
+    background-position: center;
+    border: none;
+    padding: 1px;
+    box-shadow: 0px 0px 20px #ff00904d;
+}
+#extra-info > a{
+    color: #FF0090;
+    text-decoration: none;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+#extra-info > a:hover{
+    color: #8F2AC6;
+    border-bottom: 1px solid #8F2AC6;
+}
+input[type="button"]{
+    width: 125px;
+    height: 40px;
+    margin-top: 20px;
+    background-color: #FF0090;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ffddf0;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0px 0px 20px #ff00904d;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+input[type="button"]:hover{
+    background-color: #8F2AC6;
+    box-shadow: 0px 0px 20px #8F2AC64d;
+    transform: scale(1.1);
+}
+#left-login{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+    width: 50%;
+}
+#left-login > h1{
+    color: #FF0090;
+    text-shadow: 0px 0px 20px #ff00904d;
+}
+#left-login > img{
+    width: 80%;
+}
+#extra-login{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    margin-top: 45px;
+}
+#extra-login > a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 55px;
+    height: 55px;
+    background-color: #FF0090;
+    box-shadow: 0px 0px 20px #ff00904d;
+    border-radius: 50%;
+    transition: transform 0.4s, box-shadow 0.4s, background-color 0.4s;
+}
+#extra-login > a:hover{
+    background-color: white;
+    box-shadow: 0px 0px 20px #ffddf04d;
+    transform: scale(1.1);
+}

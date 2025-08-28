@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="styles/login.css">
+</head>
+<body>
+<header>
+    <nav>
+        <a href="register.html"><img src="image/iconback.svg" alt="Sair" ></a>
+        <a href="ladding.html"><img src="image/Home.svg" alt="Home"></a>
+    </nav>
+</header>
+    <main id="main">
+        <div id="left-login">
+            <h1>Faça login<br>Para participar da nossa comunidade</h1>
+            <img src="image/mask.svg" alt="Mascara">
+        </div>
+        <div id="right-login">  
+            <div id="login-area">
+                <h1>Login</h1>
+                <div class="form">
+                    <label for="usuario">Usuário</label>
+                    <input type="text" name="nome" id="nome" placeholder="Usuário" autocomplete="nickname">
+                </div>
+                <div class="form">
+                    <label for="senha">Senha</label>
+                    <input type="password" name="senha" id="senha" placeholder="Senha" min="8" autocomplete="current-password">
+                </div>
+                <div id="extra-info">
+                    <input type="checkbox" name="remember" id="remember" checked>
+                    <label for="remember">Manter-me logado</label>
+                    <a href="password-losing">Esqueceu a Senha?</a>
+                </div>
+                <input type="button" value="Logar">
+                <div id="extra-login">
+                    <a href=""><img src="image/google.svg" alt="Google"></a>
+                    <a href=""><img src="image/facebook.svg" alt="Facebook"></a>
+                    <a href=""><img src="image/apple.svg" alt="Apple"></a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
